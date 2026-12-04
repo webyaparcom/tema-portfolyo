@@ -77,7 +77,8 @@
         "vurguBg": "var(--mx-site-primary, #2563eb)",
         "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
         "logoH": "44px",
-        "bgcolor": "var(--mx-site-bg, #ffffff)"
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "logoimg": ""
       },
       "version": "1.0.0",
       "icon": "change_history",
@@ -792,7 +793,7 @@
       "id": "g3in01",
       "desing": {
         "img": "portfolyo-hero-portre.webp",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface, #ffffff)",
         "name": {
           "tr": "Hakkımda",
           "en": "About me",
@@ -1410,7 +1411,7 @@
       "name": "Değer Onay Listesi — çift sütun tik işaretli ilkeler",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
         "linecolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
@@ -1702,7 +1703,7 @@
       "name": "Değer Onay Listesi — çift sütun tik işaretli ilkeler",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
         "linecolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
@@ -1822,7 +1823,7 @@
       "name": "Yorum Çevir Kart — önde kişi, arkada yorum",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "linecolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
         "accentText": "var(--mx-site-primary-contrast, #ffffff)",
@@ -2244,6 +2245,153 @@
           "tr": "Randevu talebi\nTarih: {date}\nZaman: {part}\nAd: {name}\nTelefon: {phone}\nE-posta: {email}\nNot: {note}",
           "en": "Booking request\nDate: {date}\nTime: {part}\nName: {name}\nPhone: {phone}\nE-mail: {email}\nNote: {note}",
           "ar": "طلب حجز\nالتاريخ: {date}\nالوقت: {part}\nالاسم: {name}\nالهاتف: {phone}\nالبريد: {email}\nملاحظة: {note}"
+        },
+        "mode": "randevu",
+        "demo": true,
+        "location": {
+          "tr": "Atölye Sokak No: 12, Şahinbey, Gaziantep (kurgusal adres)",
+          "en": "12 Atolye Street, Sahinbey, Gaziantep (fictional address)",
+          "ar": "شارع الأتيليه رقم 12، شاهين بي، غازي عنتاب (عنوان افتراضي)"
+        },
+        "badge": {
+          "tr": "Çekim rezervasyonu",
+          "en": "Shoot booking",
+          "ar": "حجز جلسة تصوير"
+        },
+        "kvkk": {
+          "text": {
+            "tr": "Kişisel verilerimin bu rezervasyon talebi için işlenmesine ilişkin aydınlatma metnini okudum.",
+            "en": "I have read the privacy notice on how my personal data is processed for this booking request.",
+            "ar": "لقد قرأتُ إشعار الخصوصية المتعلق بمعالجة بياناتي الشخصية لطلب الحجز هذا."
+          },
+          "href": "kisiselveriler"
+        },
+        "services": [
+          {
+            "id": "portre",
+            "name": {
+              "tr": "Portre çekimi",
+              "en": "Portrait session",
+              "ar": "جلسة بورتريه"
+            },
+            "duration": 60,
+            "price": 3500
+          },
+          {
+            "id": "aile",
+            "name": {
+              "tr": "Aile ve çift çekimi",
+              "en": "Family or couple session",
+              "ar": "جلسة عائلة أو أزواج"
+            },
+            "duration": 180,
+            "price": 6900
+          },
+          {
+            "id": "urun",
+            "name": {
+              "tr": "Ürün ve katalog çekimi",
+              "en": "Product and catalogue shoot",
+              "ar": "تصوير منتجات وكتالوج"
+            },
+            "duration": 120,
+            "price": 6900
+          },
+          {
+            "id": "mimari",
+            "name": {
+              "tr": "Mimari ve iç mekân",
+              "en": "Architecture and interiors",
+              "ar": "العمارة والتصميم الداخلي"
+            },
+            "duration": 240,
+            "price": 12500
+          },
+          {
+            "id": "etkinlik",
+            "name": {
+              "tr": "Etkinlik ve davet",
+              "en": "Event or gathering",
+              "ar": "فعالية أو مناسبة"
+            },
+            "duration": 180
+          }
+        ],
+        "staff": [
+          {
+            "id": "deniz",
+            "name": {
+              "tr": "Deniz Altan",
+              "en": "Deniz Altan",
+              "ar": "دنيز ألتان"
+            },
+            "role": {
+              "tr": "Baş fotoğrafçı",
+              "en": "Lead photographer",
+              "ar": "المصوّر الرئيسي"
+            },
+            "services": [
+              "portre",
+              "aile",
+              "etkinlik",
+              "mimari"
+            ]
+          },
+          {
+            "id": "mina",
+            "name": {
+              "tr": "Mina Sezer",
+              "en": "Mina Sezer",
+              "ar": "مينا سيزر"
+            },
+            "role": {
+              "tr": "Ürün ve iç mekân fotoğrafçısı",
+              "en": "Product and interior photographer",
+              "ar": "مصوّرة المنتجات والتصميم الداخلي"
+            },
+            "services": [
+              "urun",
+              "mimari",
+              "portre"
+            ]
+          }
+        ],
+        "ui": {
+          "doneTitle_randevu": {
+            "tr": "Rezervasyon talebiniz hazır",
+            "en": "Your booking request is ready",
+            "ar": "طلب حجزك جاهز"
+          },
+          "newBooking_randevu": {
+            "tr": "Yeni rezervasyon",
+            "en": "New booking",
+            "ar": "حجز جديد"
+          },
+          "myTitle_randevu": {
+            "tr": "Rezervasyonlarım",
+            "en": "My bookings",
+            "ar": "حجوزاتي"
+          },
+          "svcFallback_randevu": {
+            "tr": "Çekim",
+            "en": "Shoot",
+            "ar": "جلسة تصوير"
+          },
+          "msg_randevu_head": {
+            "tr": "Merhaba, {name} adına {date} saat {time} için {service} çekimi ayırtmak istiyorum.",
+            "en": "Hello, I would like to book a {service} shoot on {date} at {time} under the name {name}.",
+            "ar": "مرحبًا، أودّ حجز جلسة {service} يوم {date} الساعة {time} باسم {name}."
+          },
+          "mailSubject_randevu": {
+            "tr": "Çekim rezervasyon talebi – {name}",
+            "en": "Shoot booking request – {name}",
+            "ar": "طلب حجز جلسة تصوير – {name}"
+          },
+          "icsSummary_randevu": {
+            "tr": "Çekim: {service}",
+            "en": "Shoot: {service}",
+            "ar": "جلسة تصوير: {service}"
+          }
         }
       },
       "id": "rmvkxc",
